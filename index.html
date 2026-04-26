@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>导航 - 故事</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{font-family:"微软雅黑",sans-serif;background:#1a1a2e;color:#eee}
+        .container{max-width:1200px;margin:0 auto;padding:20px}
+        .header{text-align:center;padding:30px 0}
+        .header h1{font-size:2.5rem;color:#00ffcc}
+        .nav-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:20px;margin-top:30px}
+        .nav-card{background:#16213e;padding:20px;border-radius:10px;text-align:center;transition:transform .3s}
+        .nav-card:hover{transform:translateY(-5px);box-shadow:0 0 15px rgba(0,255,204,.3)}
+        .nav-card a{color:#00ffcc;text-decoration:none;font-size:1.1rem}
+        .footer{text-align:center;padding:20px 0;margin-top:50px;color:#666;font-size:.9rem}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>故事 导航</h1>
+            <p>优质站点聚合</p>
+        </div>
+        <div class="nav-grid">
+            <div class="nav-card"><a href="故事.cc">C7</a></div>
+            <div class="nav-card"><a href="#">站点2</a></div>
+            <div class="nav-card"><a href="#">站点3</a></div>
+            <div class="nav-card"><a href="#">站点4</a></div>
+        </div>
+        <div class="footer">© 2025 故事.cc 仅供学习</div>
+    </div>
+</body>
+</html>
